@@ -37,7 +37,7 @@ class AnggotaController extends Controller
         ], [
             'nama.required' => 'Nama anggota wajib diisi.',
             'nama.max' => 'Nama anggota maksimal 100 karakter.',
-            'email.required' => 'Email anggota wajib diisi.',
+            'email.required' => 'Email anggota wajib diisi.',  
             'email.email' => 'Format email anggota tidak valid.',
             'email.max' => 'Email anggota maksimal 100 karakter.',
             'email.unique' => 'Email ini sudah digunakan oleh anggota lain.',
